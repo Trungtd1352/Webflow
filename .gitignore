@@ -1,0 +1,12 @@
+# Môi trường ảo Python & cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Thư mục chứa file âm thanh render ra
+output_audio/
+
+# File hệ thống Windows / macOS
+.DS_Store
+Thumbs.db

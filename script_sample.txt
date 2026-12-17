@@ -1,0 +1,3 @@
+Xin chào các bạn, chào mừng đã quay trở lại với kênh chia sẻ kiến thức công nghệ.
+Hôm nay chúng ta sẽ cùng tìm hiểu cách xây dựng hệ thống lồng tiếng AI tiếng Việt cực kỳ tự nhiên và nhanh chóng.
+Chỉ cần một đoạn giọng mẫu sạch tiếng và vài dòng code Python, bạn đã có thể tự động hóa toàn bộ quy trình sản xuất video.

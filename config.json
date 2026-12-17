@@ -1,0 +1,9 @@
+{
+  "colab_url": "https://YOUR-LINK.gradio.live",
+  "ref_audio_path": "samples\\adam_sample.wav",
+  "ref_text": "nhập chính xác nội dung lời thoại của file giọng mẫu adam_sample.wav tại đây",
+  "output_dir": "output_audio",
+  "speed": 1.0,
+  "max_retries": 3,
+  "retry_delay": 3.0
+}
